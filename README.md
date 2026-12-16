@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Geetapan Na POS
 
 Aplikasi kasir berbasis HTML, CSS, dan JavaScript. Tidak memerlukan instalasi paket, build, PHP, atau database server.
@@ -21,3 +22,6 @@ Menu, kategori, stok, pengaturan biaya layanan, dan transaksi tersimpan otomatis
 - **Laporan:** filter rentang tanggal untuk melihat omzet, transaksi, menu terlaris, pembayaran, kanal, dan riwayat.
 
 Data awal dimuat otomatis saat pertama kali aplikasi dibuka. Hindari menghapus data situs/browser sebelum mencadangkan transaksi yang ingin disimpan.
+=======
+# aplikasi-kasir
+>>>>>>> a973daba064b2a33eaa22799b92ffadc6ea34eeb
